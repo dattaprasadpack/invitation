@@ -1,0 +1,1486 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>शुभविवाह · सिद्धी &amp; प्रतिक</title>
+  <meta name="description" content="सिद्धी &amp; प्रतिक यांचा शुभविवाह · रविवार, दि. २८/०२/२०२७, दुपारी २ वा. २५ मि. · मु. वारळ, ता. म्हसळा, जि. रायगड" />
+  <meta name="theme-color" content="#f7dfe4" />
+  <!-- Link preview (WhatsApp etc.): add og:url and og:image here once the
+       final web address is known. The image needs a full https:// address. -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="सिद्धी &amp; प्रतिक · शुभविवाह" />
+  <meta property="og:description" content="रविवार, दि. २८/०२/२०२७ · दुपारी २ वा. २५ मि. · मु. वारळ, ता. म्हसळा, जि. रायगड" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Gotu&family=Kalam:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      /* Marathi fonts: change these two lines to try others (add the font to the Google Fonts link above).
+         Check that joined letters like त्र, द्ध, श्री render whole: Yatra One, Martel, Amita, Eczar do not. */
+      --mr-display: 'Kalam';
+      --mr-body: 'Gotu';
+      --rose: #d4889a;
+      --rose-deep: #a54a62;
+      --wine: #6d2b3f;
+      --ink: #5a3b35;
+      --ink-soft: #7d5a52;
+      --gold: #b8924f;
+      --leaf: #9fb293;
+      --leaf-2: #c3d1b5;
+      --flower: #f2b8c4;
+      --flower-edge: #e39aab;
+      --flower-mid: #e2b45f;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      height: 100%;
+      overflow: hidden;
+      overscroll-behavior: none;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-user-select: none;
+      user-select: none;
+    }
+    body {
+      height: 100vh;
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: var(--ink);
+      font-family: var(--mr-body), 'Cormorant Garamond', Georgia, serif;
+      background:
+        radial-gradient(ellipse at 15% 8%, rgba(252, 226, 233, 0.95) 0%, transparent 55%),
+        radial-gradient(ellipse at 88% 92%, rgba(239, 224, 202, 0.95) 0%, transparent 60%),
+        linear-gradient(165deg, #fbeef0 0%, #f6e8de 55%, #efe2d0 100%);
+      background-color: #f6e8de;
+    }
+
+    /* Language: both texts are in the page, only one is shown */
+    html[lang="mr"] .en,
+    html[lang="en"] .mr { display: none !important; }
+    .mr { font-family: var(--mr-body), serif; letter-spacing: 0; }
+    .en { font-family: 'Cormorant Garamond', Georgia, serif; }
+
+    /* ============ Background decoration ============ */
+    .bg-corner {
+      position: fixed;
+      width: min(42vw, 300px);
+      aspect-ratio: 1;
+      pointer-events: none;
+      opacity: 0.5;
+      z-index: 0;
+    }
+    .bg-corner.tl { top: -10px; left: -10px; }
+    .bg-corner.br { bottom: -10px; right: -10px; transform: scale(-1, -1); }
+    .petals { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 1; }
+    .petal { position: absolute; top: -40px; animation: petalFall linear infinite; will-change: transform; }
+    .petal i {
+      display: block;
+      width: var(--s, 14px);
+      height: calc(var(--s, 14px) * 0.8);
+      border-radius: 80% 0 80% 0;
+      background: radial-gradient(circle at 30% 30%, #fff3f5 0%, #f5bfcb 50%, #e795a8 100%);
+      opacity: 0.85;
+      animation: petalSway ease-in-out infinite alternate;
+    }
+    @keyframes petalFall {
+      from { transform: translate3d(0, 0, 0); }
+      to { transform: translate3d(var(--dx, 30px), calc(100vh + 80px), 0); }
+    }
+    @keyframes petalSway {
+      from { transform: translateX(-12px) rotate(-30deg) scaleX(1); }
+      to { transform: translateX(12px) rotate(50deg) scaleX(0.55); }
+    }
+
+    /* ============ Top and bottom bars ============ */
+    .bar {
+      position: relative;
+      z-index: 20;
+      width: 100%;
+      max-width: 560px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      padding-top: max(10px, env(safe-area-inset-top));
+      flex-shrink: 0;
+    }
+    .bar.bottom {
+      justify-content: center;
+      gap: 16px;
+      padding-bottom: max(12px, env(safe-area-inset-bottom));
+    }
+    .btn {
+      -webkit-appearance: none;
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      min-width: 42px;
+      padding: 0;
+      border-radius: 999px;
+      border: 1px solid rgba(165, 74, 98, 0.32);
+      background: rgba(255, 250, 247, 0.78);
+      color: var(--wine);
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(165, 74, 98, 0.12);
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+      transition: background 0.2s ease, opacity 0.2s ease;
+    }
+    .btn:hover, .btn:focus-visible { background: #fff; outline: none; }
+    .btn:disabled { opacity: 0.35; cursor: default; }
+    .btn svg { width: 18px; height: 18px; }
+    .music-btn .icon-off { display: none; }
+    .music-btn[aria-pressed="false"] .icon-on { display: none; }
+    .music-btn[aria-pressed="false"] .icon-off { display: block; }
+    .music-btn[aria-pressed="true"] { background: linear-gradient(#fbe3e8, #f4cbd4); }
+    .lang-switch {
+      display: inline-flex;
+      gap: 2px;
+      padding: 3px;
+      border-radius: 999px;
+      background: rgba(255, 250, 247, 0.78);
+      border: 1px solid rgba(165, 74, 98, 0.32);
+      box-shadow: 0 4px 14px rgba(165, 74, 98, 0.12);
+    }
+    .lang-switch button {
+      -webkit-appearance: none;
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--ink-soft);
+      min-height: 36px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      cursor: pointer;
+      font: 600 14px/1 'Cormorant Garamond', Georgia, serif;
+      letter-spacing: 0.06em;
+    }
+    .lang-switch button[data-lang="mr"] { font: 400 14px/1 var(--mr-body), serif; letter-spacing: 0; }
+    .lang-switch button[aria-pressed="true"] { background: linear-gradient(#e9a3b3, #c96f86); color: #fff; }
+    .top-names {
+      flex: 1;
+      text-align: center;
+      font: 400 15px/1.2 var(--mr-display), serif;
+      color: var(--rose-deep);
+      opacity: 0;
+      transition: opacity 0.6s ease;
+    }
+    .top-names .en { font: 400 24px/1 'Great Vibes', cursive; }
+    .is-open .top-names { opacity: 1; }
+    .nav-mid { min-width: 150px; display: flex; align-items: center; justify-content: center; }
+    .dots { display: none; gap: 7px; align-items: center; }
+    .is-open .dots { display: flex; }
+    .dot { width: 8px; height: 8px; border-radius: 6px; background: rgba(165, 74, 98, 0.25); transition: width 0.3s ease, background 0.3s ease; }
+    .dot.on { width: 22px; background: var(--rose-deep); }
+    .hint { font-size: 16px; color: var(--rose-deep); animation: hintPulse 2.4s ease-in-out infinite; white-space: nowrap; }
+    .hint .en { font-style: italic; font-weight: 600; font-size: 18px; letter-spacing: 0.04em; }
+    .is-open .hint { display: none; }
+    @keyframes hintPulse { 50% { opacity: 0.45; } }
+
+    /* ============ The book: folds along a horizontal line ============
+       Each leaf sits on the bottom half and turns up over the fold.
+       Its front is the lower page; its back becomes the upper page. */
+    .stage {
+      position: relative;
+      z-index: 10;
+      flex: 1;
+      min-height: 0;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .holder { opacity: 0; transition: opacity 0.8s ease; will-change: transform; }
+    .ready .holder { opacity: 1; }
+    .book {
+      position: relative;
+      width: var(--pw, 330px);
+      height: calc(var(--ph, 350px) * 2);
+      perspective: 1700px;
+      touch-action: none;
+      cursor: pointer;
+      --r: calc(var(--pw, 330px) * 0.06);   /* page corner radius */
+    }
+    .leaf {
+      position: absolute;
+      left: 0;
+      top: 50%;
+      width: 100%;
+      height: 50%;
+      transform-origin: 50% 0;
+      transform-style: preserve-3d;
+    }
+    .flap {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      transform-origin: 50% 0;
+      transform-style: preserve-3d;
+    }
+    .face {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      top: -1px;                                      /* overlap the fold by a pixel: no hairline gap */
+      border-radius: 0 0 var(--r) var(--r);           /* lower page: round outer corners only */
+      box-shadow: 0 9px 12px -6px rgba(110, 43, 63, 0.22);   /* falls away from the fold only */
+    }
+    .face.back {
+      transform: rotateX(180deg);
+      border-radius: var(--r) var(--r) 0 0;           /* upper page */
+      box-shadow: 0 -9px 12px -6px rgba(110, 43, 63, 0.22);  /* turned over, so this points away from the fold too */
+    }
+    .face.cover { border-radius: var(--r); }
+    /* darkens a page while it lifts / lands (set from the script) */
+    .face::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: #5a2433;
+      opacity: var(--shade-f, 0);
+      pointer-events: none;
+      z-index: 5;
+    }
+    .face.back::after { opacity: var(--shade-b, 0); }
+    .leaf.moving .face { filter: brightness(var(--lit, 1)); }
+    .page-in {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 8% 9%;
+      font-size: calc(var(--pw, 330px) * 0.05);
+      line-height: 1.45;
+      background:
+        radial-gradient(ellipse at 50% 45%, rgba(255, 252, 246, 0.95) 0%, transparent 70%),
+        radial-gradient(ellipse at 100% 0%, rgba(239, 195, 204, 0.38) 0%, transparent 50%),
+        radial-gradient(ellipse at 0% 100%, rgba(239, 195, 204, 0.32) 0%, transparent 50%),
+        linear-gradient(#fbf4ea, #f4e8d6);
+    }
+    /* double frame */
+    .page-in::before,
+    .page-in::after { content: ''; position: absolute; pointer-events: none; border-radius: calc(var(--r) * 0.7); }
+    .page-in::before { inset: 3.4%; border: 1px solid rgba(184, 146, 79, 0.6); }
+    .page-in::after { inset: 5%; border: 1px solid rgba(212, 136, 154, 0.45); border-radius: calc(var(--r) * 0.5); }
+    .corner { position: absolute; width: 23%; aspect-ratio: 1; pointer-events: none; z-index: 1; }
+    .corner.tl { top: 1.5%; left: 1.5%; }
+    .corner.tr { top: 1.5%; right: 1.5%; transform: scaleX(-1); }
+    .corner.bl { bottom: 1.5%; left: 1.5%; transform: scaleY(-1); }
+    .corner.br { bottom: 1.5%; right: 1.5%; transform: scale(-1, -1); }
+    .content { position: relative; z-index: 2; width: 100%; display: flex; flex-direction: column; align-items: center; }
+    .face a { cursor: pointer; }
+
+    /* Typography inside the pages (em, so it scales with the page) */
+    .ganesh { width: 2.6em; height: 2.35em; color: var(--rose-deep); margin-bottom: 0.15em; }
+    .blessing { font-size: 0.9em; color: var(--rose-deep); margin: 0 0 0.35em; }
+    .blessing .en { font-weight: 700; letter-spacing: 0.14em; font-size: 0.95em; }
+    .divider { width: 70%; height: auto; aspect-ratio: 240 / 24; margin: 0.6em auto; color: var(--rose); }
+    .divider.sm { width: 44%; margin: 0.45em auto; }
+    .kicker { font-size: 0.86em; color: var(--rose-deep); margin: 0 0 0.2em; }
+    .kicker .en { font-family: 'Cinzel', serif; font-weight: 600; letter-spacing: 0.2em; font-size: 0.85em; }
+    .h { font-size: 1.35em; line-height: 1.25; color: var(--wine); margin: 0 0 0.35em; }
+    .h .mr { font-family: var(--mr-display), serif; }
+    .h .en { font-family: 'Cinzel', serif; font-weight: 600; letter-spacing: 0.05em; font-size: 0.8em; }
+    .p { font-size: 0.86em; line-height: 1.55; margin: 0.5em 0 0; color: var(--ink-soft); }
+    .p .en { font-size: 1.12em; font-weight: 500; line-height: 1.4; }
+    .honor { font-size: 0.84em; color: var(--ink-soft); margin: 0 0 0.1em; }
+    .honor .en { font-size: 1em; font-weight: 600; letter-spacing: 0.06em; }
+    .name { font-size: 2.05em; line-height: 1.12; color: var(--rose-deep); margin: 0; }
+    .name .mr { font-family: var(--mr-display), serif; }
+    .name .en { font-family: 'Great Vibes', cursive; font-size: 1.25em; line-height: 1.02; }
+    .amp { font-family: 'Great Vibes', cursive; font-size: 1.5em; line-height: 1; color: var(--gold); margin: 0.05em 0; }
+    .line { font-size: 0.88em; line-height: 1.5; margin: 0; }
+    .line .en { font-size: 1.08em; font-weight: 600; }
+    .line.soft { color: var(--ink-soft); font-size: 0.86em; }
+    .line.soft .en { font-weight: 500; }
+    .person-name { font-size: 1.3em; line-height: 1.3; color: var(--rose-deep); margin: 0 0 0.1em; }
+    .person-name .mr { font-family: var(--mr-display), serif; }
+    .person-name .en { font-family: 'Cinzel', serif; font-weight: 600; font-size: 0.82em; letter-spacing: 0.04em; }
+
+    /* Date block */
+    .date-row { display: flex; align-items: center; justify-content: center; gap: 0.75em; margin: 0.1em 0 0.2em; color: var(--wine); }
+    .date-side {
+      min-width: 5.2em;
+      padding: 0.3em 0;
+      border-top: 1px solid rgba(184, 146, 79, 0.7);
+      border-bottom: 1px solid rgba(184, 146, 79, 0.7);
+      font-size: 0.86em;
+      line-height: 1.35;
+    }
+    .date-side .en { font-family: 'Cinzel', serif; font-weight: 600; font-size: 0.85em; letter-spacing: 0.08em; }
+    .date-mid { line-height: 1; }
+    .date-day { display: block; font-size: 2.7em; line-height: 1; color: var(--rose-deep); }
+    /* Rozha One draws Devanagari digits like Latin ones, so Marathi numbers use Tiro */
+    .date-day .mr { font-family: var(--mr-body), serif; }
+    .date-day .en { font-family: 'Cinzel', serif; font-weight: 600; }
+    .date-mon { display: block; font-size: 0.82em; margin-top: 0.2em; }
+    .date-mon .en { font-family: 'Cinzel', serif; font-weight: 600; letter-spacing: 0.1em; font-size: 0.85em; }
+
+    /* Haldi card */
+    .event {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 0.75em;
+      text-align: left;
+      padding: 0.55em 0.8em;
+      border-radius: 0.8em;
+      background: linear-gradient(135deg, rgba(247, 221, 227, 0.75), rgba(251, 240, 236, 0.6));
+      border: 1px solid rgba(212, 136, 154, 0.45);
+    }
+    .event svg { width: 2.6em; height: 2.6em; flex-shrink: 0; }
+    .event-title { font-size: 1.1em; line-height: 1.3; color: var(--wine); margin: 0 0 0.05em; }
+    .event-title .mr { font-family: var(--mr-display), serif; }
+    .event-title .en { font-family: 'Cinzel', serif; font-weight: 600; font-size: 0.8em; letter-spacing: 0.05em; }
+    .event .line { font-size: 0.84em; }
+
+    /* Countdown */
+    .cd-label { font-size: 0.82em; color: var(--ink-soft); margin: 0.55em 0 0.3em; }
+    .cd-label .en { font-style: italic; font-size: 1.05em; }
+    .cd { display: flex; gap: 0.4em; justify-content: center; }
+    .cd > div {
+      min-width: 3.1em;
+      padding: 0.3em 0.2em 0.25em;
+      border-radius: 0.6em;
+      background: rgba(255, 252, 248, 0.85);
+      border: 1px solid rgba(184, 146, 79, 0.45);
+    }
+    .cd b { display: block; font-size: 1.2em; line-height: 1.2; color: var(--rose-deep); font-family: var(--mr-body), serif; font-weight: 400; }
+    html[lang="en"] .cd b { font-family: 'Cinzel', serif; font-weight: 600; }
+    .cd small { display: block; font-size: 0.72em; color: var(--ink-soft); }
+    .cd small .en { font-family: 'Cinzel', serif; letter-spacing: 0.08em; font-size: 0.9em; }
+
+    /* Venue */
+    .venue-icon { width: 2.6em; height: 2.6em; color: var(--rose-deep); margin-bottom: 0.1em; }
+    .venue-name { font-size: 1.6em; line-height: 1.3; color: var(--rose-deep); margin: 0 0 0.2em; }
+    .venue-name .mr { font-family: var(--mr-display), serif; }
+    .venue-name .en { font-family: 'Cinzel', serif; font-weight: 600; font-size: 0.75em; letter-spacing: 0.05em; }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45em;
+      margin-top: 0.7em;
+      padding: 0.6em 1.2em;
+      border-radius: 999px;
+      background: linear-gradient(#d8899c, #b45a72);
+      color: #fff;
+      text-decoration: none;
+      font-size: 0.95em;
+      line-height: 1;
+      box-shadow: 0 0.3em 0.8em rgba(165, 74, 98, 0.3);
+    }
+    .pill svg { width: 1.15em; height: 1.15em; }
+    .pill .en { font-weight: 700; letter-spacing: 0.06em; font-size: 1.05em; }
+
+    /* Hosts (back cover) */
+    .host { margin: 0.15em 0 0.45em; }
+    .host .person-name { font-size: 1.12em; }
+    .call {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4em;
+      padding: 0.3em 0.9em;
+      border-radius: 999px;
+      border: 1px solid rgba(165, 74, 98, 0.4);
+      background: rgba(255, 252, 248, 0.85);
+      color: var(--wine);
+      text-decoration: none;
+      font-size: 0.84em;
+      line-height: 1.2;
+    }
+    .call svg { width: 1em; height: 1em; color: var(--rose-deep); }
+    .call .en { font-weight: 700; letter-spacing: 0.06em; font-size: 1.05em; }
+    .closing { font-size: 1em; color: var(--wine); margin: 0.1em 0 0; }
+    .closing .mr { font-family: var(--mr-display), serif; }
+    .closing .en { font-family: 'Great Vibes', cursive; font-size: 1.5em; }
+
+    /* ============ Covers ============ */
+    .cover .page-in {
+      padding: 6%;
+      background:
+        radial-gradient(circle at 50% 38%, rgba(255, 238, 242, 0.9) 0%, transparent 60%),
+        linear-gradient(155deg, #f7d6dd 0%, #efc1cb 55%, #e7afbc 100%);
+      --flower: #fff4f6;
+      --flower-edge: #f6d3db;
+      --flower-mid: #d9b26a;
+      --leaf: #c9a96b;
+      --leaf-2: #e2cc9c;
+    }
+    .cover .page-in::before { border: 2px solid rgba(201, 165, 96, 0.85); }
+    .cover .page-in::after { border: 1px solid rgba(255, 246, 236, 0.85); }
+    .mandala {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 92%;
+      aspect-ratio: 1;
+      transform: translate(-50%, -50%);
+      color: #fff;
+      opacity: 0.35;
+      pointer-events: none;
+    }
+    .arch {
+      position: relative;
+      z-index: 2;
+      width: 72%;
+      height: 86%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 13% 7% 7%;
+      border-radius: 50% 50% 0.8em 0.8em / 34% 34% 0.8em 0.8em;
+      background: linear-gradient(#fdf8f1, #f6eadb);
+      border: 0.12em solid #d4b47a;
+      box-shadow:
+        inset 0 0 0 0.35em #fdf8f1,
+        inset 0 0 0 0.45em rgba(184, 146, 79, 0.55),
+        0 0.5em 1.2em rgba(110, 43, 63, 0.18);
+    }
+    .arch .ganesh { width: 2.3em; height: 2.1em; }
+    .arch .name { font-size: 1.85em; }
+    .arch .amp { font-size: 1.3em; }
+    .cover-date { font-size: 0.86em; color: var(--wine); letter-spacing: 0.1em; margin: 0; }
+    .cover-date .en { font-family: 'Cinzel', serif; font-weight: 600; letter-spacing: 0.16em; }
+    .panel {
+      position: relative;
+      z-index: 2;
+      width: 84%;
+      height: 86%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 5% 6%;
+      border-radius: calc(var(--r) * 0.9);
+      background: linear-gradient(#fdf8f1, #f6eadb);
+      border: 0.12em solid #d4b47a;
+      box-shadow:
+        inset 0 0 0 0.35em #fdf8f1,
+        inset 0 0 0 0.45em rgba(184, 146, 79, 0.55),
+        0 0.5em 1.2em rgba(110, 43, 63, 0.18);
+    }
+
+    .event-icon { width: 2.8em; height: 2.8em; margin-bottom: 0.1em; }
+    .event-icon.big { width: 4.4em; height: 4.4em; margin-bottom: 0.3em; }
+    .monogram {
+      width: 5.6em;
+      height: 5.6em;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.12em;
+      margin: 0.35em auto 0.5em;
+      background: radial-gradient(circle, #fff9f3 0%, #f8e6e6 100%);
+      box-shadow: inset 0 0 0 0.14em #d4b47a, inset 0 0 0 0.32em #fff9f3, inset 0 0 0 0.4em rgba(212, 136, 154, 0.5);
+      color: var(--rose-deep);
+    }
+    .monogram .mr { font-family: var(--mr-display), serif; font-weight: 700; font-size: 1.7em; }
+    .monogram .en { font-family: 'Great Vibes', cursive; font-size: 2.2em; }
+    .monogram i { font-style: normal; font-family: 'Great Vibes', cursive; font-size: 1.4em; color: var(--gold-ink); }
+
+    /* Kalam headings and names in bold */
+    .h .mr, .name .mr, .person-name .mr, .event-title .mr, .venue-name .mr, .closing .mr, .top-names .mr { font-weight: 700; }
+
+    /* ============ Gold accents ============ */
+    :root {
+      --gold-grad: linear-gradient(120deg, #9c7330 0%, #e9cf88 26%, #b88a3d 46%, #f6e2a6 64%, #a67b34 100%);
+      --gold-ink: #a8822f;
+    }
+    /* metallic gold outer frame on every page (a gradient ring that follows the rounded corners) */
+    .page-in::before,
+    .cover .page-in::before {
+      border: 0;
+      padding: 1.6px;
+      background: var(--gold-grad);
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+    }
+    .cover .page-in::before { padding: 2.6px; }
+    .divider { color: var(--gold-ink); }
+    .amp {
+      background: var(--gold-grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .cover-date { color: var(--gold-ink); }
+    .arch, .panel { border-color: transparent; }
+    .arch::before,
+    .panel::before {
+      content: '';
+      position: absolute;
+      inset: -0.12em;
+      border-radius: inherit;
+      padding: 0.16em;
+      background: var(--gold-grad);
+      background-size: 250% 250%;
+      animation: goldShimmer 7s ease-in-out infinite;
+      -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+      -webkit-mask-composite: xor;
+      mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+      pointer-events: none;
+    }
+    @keyframes goldShimmer { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+    .event { border-color: rgba(184, 146, 79, 0.55); }
+    .btn, .lang-switch { border-color: rgba(184, 146, 79, 0.6); }
+    .dot.on { background: var(--gold-grad); }
+    .pill { box-shadow: 0 0.3em 0.8em rgba(165, 74, 98, 0.3), inset 0 0 0 1.5px rgba(246, 226, 166, 0.8); }
+
+
+    /* ============ Chiffon ribbon and wax seal around the closed patrika ============ */
+    .ribbon {
+      position: absolute;
+      left: -2%;
+      right: -2%;
+      top: calc(50% + var(--ph, 350px) * 0.71);
+      height: calc(var(--ph, 350px) * 0.15);
+      z-index: 300;
+      pointer-events: none;
+    }
+    .ribbon .band {
+      position: absolute;
+      top: 0;
+      width: 51%;
+      height: 100%;
+      overflow: visible;
+      opacity: 0.96;
+      filter: drop-shadow(0 3px 4px rgba(90, 40, 35, 0.28));
+      transition: transform 0.9s cubic-bezier(0.55, 0, 0.8, 0.4) 0.4s, opacity 0.6s ease 0.65s;
+    }
+    .ribbon .band.left { left: 0; transform-origin: 100% 50%; }
+    .ribbon .band.right { right: 0; transform-origin: 50% 50%; transform: scaleX(-1); }
+    .ribbon .tails {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: calc(var(--pw, 330px) * 0.6);
+      height: calc(var(--pw, 330px) * 0.6);
+      transform: translate(-50%, -30%);
+      overflow: visible;
+      filter: drop-shadow(0 4px 5px rgba(90, 40, 35, 0.3));
+      transition: transform 0.85s cubic-bezier(0.5, 0, 0.75, 0) 0.25s, opacity 0.6s ease 0.4s;
+    }
+    .ribbon .seal {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: calc(var(--pw, 330px) * 0.25);
+      height: calc(var(--pw, 330px) * 0.25);
+      transform: translate(-50%, -50%);
+      overflow: visible;
+      filter: drop-shadow(0 4px 6px rgba(70, 45, 15, 0.45));
+      animation: sealBreathe 2.8s ease-in-out infinite;
+    }
+    @keyframes sealBreathe {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); }
+      50% { transform: translate(-50%, -50%) scale(1.045); }
+    }
+    /* untying: the seal lifts and pops off, the ends drop, then the ribbon slips off both sides */
+    .ribbon.untie .seal { animation: sealPop 0.7s cubic-bezier(0.4, 0, 0.7, 0.2) forwards; }
+    @keyframes sealPop {
+      0% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+      30% { transform: translate(-50%, -56%) scale(1.12) rotate(-8deg); opacity: 1; }
+      100% { transform: translate(-50%, -170%) scale(0.55) rotate(30deg); opacity: 0; }
+    }
+    .ribbon.untie .tails { transform: translate(-50%, 0%) rotate(6deg); opacity: 0; }
+    .ribbon.untie .band.left { transform: translateX(-80%) rotate(-6deg); opacity: 0; }
+    .ribbon.untie .band.right { transform: translateX(80%) rotate(6deg) scaleX(-1); opacity: 0; }
+
+    .hint .free { display: none; }
+    .untied .hint .tied { display: none; }
+    .untied .hint .free { display: inline; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .petals { display: none; }
+      .hint { animation: none; }
+      .ribbon .seal { animation: none; }
+      .arch::before, .panel::before { animation: none; }
+      .ribbon.untie .band, .ribbon.untie .tails { transition-duration: 0.2s; transition-delay: 0s; }
+      .ribbon.untie .seal { animation-duration: 0.25s; }
+    }
+  </style>
+</head>
+<body>
+  <!-- ============ Shared drawings ============ -->
+  <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+    <defs>
+      <symbol id="ganesh" viewBox="0 0 100 90">
+        <g fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M38,29 C39,21 44,15 50,10 C56,15 61,21 62,29 Z" fill="currentColor" fill-opacity="0.16" />
+          <path d="M43,24 C47,22.5 53,22.5 57,24" stroke-width="1.5" />
+          <path d="M46.5,17.5 C48.8,16.8 51.2,16.8 53.5,17.5" stroke-width="1.3" />
+          <rect x="35" y="29" width="30" height="4.5" rx="2" fill="currentColor" fill-opacity="0.3" />
+          <circle cx="50" cy="7" r="2.1" fill="currentColor" stroke="none" />
+          <path d="M38,37 C30,30 18,31 15,40 C12,49 18,60 28,62 C33,63 37,60 39,56" />
+          <path d="M62,37 C70,30 82,31 85,40 C88,49 82,60 72,62 C67,63 63,60 61,56" />
+          <path d="M33,41 C26,40 22,45 24,51" stroke-width="1.5" />
+          <path d="M67,41 C74,40 78,45 76,51" stroke-width="1.5" />
+          <path d="M38.5,34 C37.5,42 39,48 43,52" />
+          <path d="M61.5,34 C62.5,42 61,48 57,52" />
+          <path d="M50,35.5 C51.6,37.5 51.6,39.5 50,41 C48.4,39.5 48.4,37.5 50,35.5 Z" fill="currentColor" stroke-width="1" />
+          <path d="M41.5,44 C43.3,42.6 45.2,42.6 47,44" stroke-width="1.8" />
+          <path d="M53,44 C54.8,42.6 56.7,42.6 58.5,44" stroke-width="1.8" />
+          <path d="M45,48 C44,59 45,70 50.5,77 C56,84 66,84.5 69,77.5 C71,72.5 67.5,67.5 62.5,69.5 C65.5,70.5 66.2,74 64.2,76.8 C61.2,80.4 55.6,78.8 53.6,74 C50.8,67.5 55.5,59 55.5,48" fill="currentColor" fill-opacity="0.16" />
+          <path d="M42.6,55.5 C40.2,57.5 38.8,60 38.6,62.8" stroke-width="2" />
+        </g>
+      </symbol>
+
+      <!-- one blossom and one leaf, reused by the corner sprays -->
+      <g id="blossom">
+        <g fill="var(--flower)" stroke="var(--flower-edge)" stroke-width="0.8">
+          <ellipse cx="0" cy="-8" rx="5.6" ry="8.4" />
+          <ellipse cx="0" cy="-8" rx="5.6" ry="8.4" transform="rotate(72)" />
+          <ellipse cx="0" cy="-8" rx="5.6" ry="8.4" transform="rotate(144)" />
+          <ellipse cx="0" cy="-8" rx="5.6" ry="8.4" transform="rotate(216)" />
+          <ellipse cx="0" cy="-8" rx="5.6" ry="8.4" transform="rotate(288)" />
+        </g>
+        <circle r="3.6" fill="var(--flower-mid)" />
+        <circle r="1.4" fill="#fff8ea" />
+      </g>
+      <path id="leafShape" d="M0 0 C 6 -6.5, 16 -6.5, 22 0 C 16 6.5, 6 6.5, 0 0 Z" />
+
+      <symbol id="corner" viewBox="0 0 140 140">
+        <path d="M6 132 C 6 64, 50 14, 132 6" fill="none" stroke="var(--leaf)" stroke-width="1.6" stroke-linecap="round" />
+        <path d="M12 96 C 22 86, 30 76, 34 62" fill="none" stroke="var(--leaf)" stroke-width="1.2" stroke-linecap="round" />
+        <path d="M96 12 C 86 22, 76 30, 62 34" fill="none" stroke="var(--leaf)" stroke-width="1.2" stroke-linecap="round" />
+        <g fill="var(--leaf-2)" stroke="var(--leaf)" stroke-width="0.8">
+          <use href="#leafShape" transform="translate(8 110) rotate(-70)" />
+          <use href="#leafShape" transform="translate(10 84) rotate(-20)" />
+          <use href="#leafShape" transform="translate(18 62) rotate(-95)" />
+          <use href="#leafShape" transform="translate(110 8) rotate(-20) scale(1 -1)" />
+          <use href="#leafShape" transform="translate(84 10) rotate(-70) scale(1 -1)" />
+          <use href="#leafShape" transform="translate(62 18) rotate(5) scale(1 -1)" />
+          <use href="#leafShape" transform="translate(44 30) rotate(-140) scale(0.8)" />
+        </g>
+        <use href="#blossom" transform="translate(30 30) scale(1.15)" />
+        <use href="#blossom" transform="translate(36 64) scale(0.7) rotate(20)" />
+        <use href="#blossom" transform="translate(64 36) scale(0.7) rotate(-10)" />
+        <g fill="var(--flower-edge)">
+          <circle cx="12" cy="124" r="2.4" />
+          <circle cx="124" cy="12" r="2.4" />
+          <circle cx="22" cy="44" r="1.8" />
+          <circle cx="44" cy="22" r="1.8" />
+        </g>
+      </symbol>
+
+      <symbol id="divider" viewBox="0 0 240 24">
+        <g stroke="currentColor" stroke-linecap="round" fill="none">
+          <path d="M14 12 H94" stroke-width="1.2" opacity="0.7" />
+          <path d="M146 12 H226" stroke-width="1.2" opacity="0.7" />
+        </g>
+        <g fill="currentColor">
+          <circle cx="8" cy="12" r="2" />
+          <circle cx="232" cy="12" r="2" />
+          <path d="M100 12 l4 -4 l4 4 l-4 4 z" />
+          <path d="M132 12 l4 -4 l4 4 l-4 4 z" />
+          <path d="M120 2 C 126 7, 126 15, 120 21 C 114 15, 114 7, 120 2 Z" />
+          <path d="M120 21 C 112 19, 107 14, 105 8 C 112 9, 117 14, 120 21 Z" opacity="0.7" />
+          <path d="M120 21 C 128 19, 133 14, 135 8 C 128 9, 123 14, 120 21 Z" opacity="0.7" />
+        </g>
+      </symbol>
+
+      <g id="mPetal"><path d="M0 -40 C 15 -58, 15 -76, 0 -88 C -15 -76, -15 -58, 0 -40 Z" /></g>
+      <g id="mSmall"><path d="M0 -12 C 8 -18, 8 -26, 0 -31 C -8 -26, -8 -18, 0 -12 Z" /></g>
+      <symbol id="mandala" viewBox="-100 -100 200 200">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <circle r="97" /><circle r="90" /><circle r="38" /><circle r="33" />
+          <use href="#mPetal" /><use href="#mPetal" transform="rotate(30)" /><use href="#mPetal" transform="rotate(60)" />
+          <use href="#mPetal" transform="rotate(90)" /><use href="#mPetal" transform="rotate(120)" /><use href="#mPetal" transform="rotate(150)" />
+          <use href="#mPetal" transform="rotate(180)" /><use href="#mPetal" transform="rotate(210)" /><use href="#mPetal" transform="rotate(240)" />
+          <use href="#mPetal" transform="rotate(270)" /><use href="#mPetal" transform="rotate(300)" /><use href="#mPetal" transform="rotate(330)" />
+          <use href="#mSmall" /><use href="#mSmall" transform="rotate(45)" /><use href="#mSmall" transform="rotate(90)" /><use href="#mSmall" transform="rotate(135)" />
+          <use href="#mSmall" transform="rotate(180)" /><use href="#mSmall" transform="rotate(225)" /><use href="#mSmall" transform="rotate(270)" /><use href="#mSmall" transform="rotate(315)" />
+        </g>
+      </symbol>
+
+      <!-- haldi bowl -->
+      <symbol id="haldi" viewBox="0 0 64 64">
+        <g stroke="#7f8f62" stroke-width="1" fill="#a9bf8e">
+          <path d="M32 26 C 24 18, 16 14, 8 14 C 14 22, 22 26, 32 26 Z" />
+          <path d="M32 26 C 40 18, 48 14, 56 14 C 50 22, 42 26, 32 26 Z" />
+          <path d="M32 26 C 30 16, 32 8, 37 3 C 39 12, 37 20, 32 26 Z" fill="#c3d1a8" />
+        </g>
+        <path d="M17 27 C 20 19, 44 19, 47 27 Z" fill="#f2c230" stroke="#c99a1d" stroke-width="1" />
+        <path d="M8 30 H56 C 56 44, 46 52, 32 52 S 8 44, 8 30 Z" fill="#e9b949" stroke="#b5862a" stroke-width="1.2" />
+        <ellipse cx="32" cy="30" rx="24" ry="4.5" fill="#f6d36b" stroke="#b5862a" stroke-width="1.2" />
+        <path d="M14 38 C 24 42, 40 42, 50 38" fill="none" stroke="#d4888f" stroke-width="1.6" stroke-dasharray="1 3.2" stroke-linecap="round" />
+        <rect x="23" y="52" width="18" height="4.5" rx="2" fill="#d6a23c" stroke="#b5862a" stroke-width="1" />
+      </symbol>
+
+      <!-- mangal kalash -->
+      <symbol id="kalash" viewBox="0 0 64 64">
+        <g stroke="#7f8f62" stroke-width="1" fill="#a9bf8e">
+          <path d="M32 22 C 24 16, 16 14, 8 16 C 14 22, 24 24, 32 22 Z" />
+          <path d="M32 22 C 40 16, 48 14, 56 16 C 50 22, 40 24, 32 22 Z" />
+          <path d="M32 22 C 26 14, 20 9, 13 8 C 17 16, 24 21, 32 22 Z" fill="#c3d1a8" />
+          <path d="M32 22 C 38 14, 44 9, 51 8 C 47 16, 40 21, 32 22 Z" fill="#c3d1a8" />
+        </g>
+        <ellipse cx="32" cy="12" rx="7" ry="8.5" fill="#a5703f" stroke="#7a4e28" stroke-width="1" />
+        <path d="M28 6 C 30 4, 34 4, 36 6" fill="none" stroke="#7a4e28" stroke-width="1" />
+        <rect x="22" y="21" width="20" height="5" rx="2" fill="#d99a3a" stroke="#a8742a" stroke-width="1" />
+        <path d="M24 26 C 14 30, 12 44, 20 52 C 24 56, 28 57, 32 57 S 40 56, 44 52 C 52 44, 50 30, 40 26 Z" fill="#e8b04f" stroke="#a8742a" stroke-width="1.2" />
+        <path d="M15 38 C 26 42, 38 42, 49 38" fill="none" stroke="#c0485f" stroke-width="2" />
+        <g fill="#c0485f"><circle cx="32" cy="47" r="2.2" /><circle cx="25" cy="46" r="1.3" /><circle cx="39" cy="46" r="1.3" /></g>
+      </symbol>
+
+      <symbol id="pin" viewBox="0 0 48 48">
+        <path d="M24 45 C 24 45, 9 30.5, 9 19 A 15 15 0 0 1 39 19 C 39 30.5, 24 45, 24 45 Z" fill="currentColor" fill-opacity="0.14" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+        <path d="M17 22 V 17 L 24 11 L 31 17 V 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+        <path d="M15.5 18.2 L 24 11 L 32.5 18.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+        <rect x="21.5" y="17.5" width="5" height="4.5" fill="currentColor" />
+        <path d="M24 6.5 v 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+      </symbol>
+
+      <symbol id="phone" viewBox="0 0 24 24">
+        <path d="M5 3h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 7.1 7.1l1.4-2.3L21 15.5V19a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="map" viewBox="0 0 24 24">
+        <path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" />
+        <circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.9" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <svg class="bg-corner tl" aria-hidden="true"><use href="#corner" /></svg>
+  <svg class="bg-corner br" aria-hidden="true"><use href="#corner" /></svg>
+  <div class="petals" id="petals" aria-hidden="true"></div>
+
+  <!-- ============ Top bar ============ -->
+  <header class="bar top" id="topBar">
+    <button class="btn music-btn" id="musicBtn" type="button" aria-pressed="false" aria-label="संगीत">
+      <svg class="icon-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13" /><circle cx="6.5" cy="18" r="2.5" /><circle cx="17.5" cy="16" r="2.5" /></svg>
+      <svg class="icon-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13" /><circle cx="6.5" cy="18" r="2.5" /><circle cx="17.5" cy="16" r="2.5" /><path d="M3 3l18 18" /></svg>
+    </button>
+    <div class="top-names" aria-hidden="true"><span class="mr">सिद्धी &amp; प्रतिक</span><span class="en">Siddhi &amp; Pratik</span></div>
+    <div class="lang-switch" role="group" aria-label="भाषा / Language">
+      <button type="button" data-lang="mr" aria-pressed="true" lang="mr">मराठी</button>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+    </div>
+  </header>
+
+  <!-- ============ The book ============
+       Four leaves. Each leaf's front is a lower page and its back is the
+       upper page you see after it turns:
+         closed:   front cover (with the ribbon)
+         open 1:   page 1 invitation (top)     /  page 2 wedding muhurat (bottom)
+         open 2:   page 3 bride & groom (top)  /  page 4 haldi (bottom)
+         open 3:   page 5 venue (top)          /  page 6 hosts (bottom)
+         closed:   back cover -->
+  <main class="stage" id="stage">
+    <div class="holder" id="holder">
+      <div class="book" id="book">
+
+        <!-- Leaf 1 -->
+        <div class="leaf">
+          <!-- Front cover -->
+          <div class="face front cover">
+            <div class="page-in">
+              <svg class="mandala" aria-hidden="true"><use href="#mandala" /></svg>
+              <svg class="corner tl" aria-hidden="true"><use href="#corner" /></svg>
+              <svg class="corner tr" aria-hidden="true"><use href="#corner" /></svg>
+              <svg class="corner bl" aria-hidden="true"><use href="#corner" /></svg>
+              <svg class="corner br" aria-hidden="true"><use href="#corner" /></svg>
+              <div class="arch">
+                <svg class="ganesh" aria-hidden="true"><use href="#ganesh" /></svg>
+                <p class="kicker"><span class="mr">॥ शुभविवाह ॥</span><span class="en">SHUBH VIVAH</span></p>
+                <p class="name"><span class="mr">सिद्धी</span><span class="en">Siddhi</span></p>
+                <p class="amp">&amp;</p>
+                <p class="name"><span class="mr">प्रतिक</span><span class="en">Pratik</span></p>
+                <svg class="divider sm" aria-hidden="true"><use href="#divider" /></svg>
+                <p class="cover-date"><span class="mr">२८ · ०२ · २०२७</span><span class="en">28 · 02 · 2027</span></p>
+              </div>
+            </div>
+          </div>
+          <!-- Page 1 (top): blessing, invitation, names -->
+          <div class="face back">
+            <div class="page-in">
+              <svg class="corner tl" aria-hidden="true"><use href="#corner" /></svg>
+              <svg class="corner tr" aria-hidden="true"><use href="#corner" /></svg>
+              <div class="content">
+                <svg class="ganesh" aria-hidden="true"><use href="#ganesh" /></svg>
+                <p class="blessing"><span class="mr">॥ श्री गणेशाय नमः ॥</span><span class="en">|| SHREE GANESHAY NAMAH ||</span></p>
+                <p class="h"><span class="mr">सस्नेह निमंत्रण</span><span class="en">With Love, We Invite You</span></p>
+                <p class="honor"><span class="mr">चि. सौ. कां.</span><span class="en">Chi. Sau. Ka.</span></p>
+                <p class="name"><span class="mr">सिद्धी</span><span class="en">Siddhi</span></p>
+                <p class="amp">&amp;</p>
+                <p class="honor"><span class="mr">चि.</span><span class="en">Chi.</span></p>
+                <p class="name"><span class="mr">प्रतिक</span><span class="en">Pratik</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Leaf 2 -->
+        <div class="leaf">
+          <!-- Page 2 (bottom): wedding muhurat and countdown -->
+          <div class="face front">
+            <div class="page-in">
+              <svg class="corner bl" aria-hidden="true"><use href="#corner" /></svg>
+              <svg class="corner br" aria-hidden="true"><use href="#corner" /></svg>
+              <div class="content">
+                <svg class="event-icon" aria-hidden="true"><use href="#kalash" /></svg>
+                <p class="h"><span class="mr">शुभविवाह</span><span class="en">Wedding</span></p>
+                <p class="kicker"><span class="mr">॥ शुभ मुहूर्त ॥</span><span class="en">AUSPICIOUS MUHURAT</span></p>
+                <div class="date-row">
+                  <div class="date-side"><span class="mr">रविवार</span><span class="en">SUNDAY</span></div>
+                  <div class="date-mid">
+                    <span class="date-day"><span class="mr">२८</span><span class="en">28</span></span>
+                    <span class="date-mon"><span class="mr">फेब्रुवारी २०२७</span><span class="en">FEB 2027</span></span>
+                  </div>
+                  <div class="date-side"><span class="mr">दुपारी<br />२ वा. २५ मि.</span><span class="en">2:25<br />PM</span></div>
+                </div>
+                <svg class="divider sm" aria-hidden="true"><use href="#divider" /></svg>
+                <p class="cd-label" id="cdLabel"><span class="mr">शुभमुहूर्तास अवघे</span><span class="en">Counting down to the muhurat</span></p>
+                <div class="cd" id="cd" role="timer">
+                  <div><b id="cdD">0</b><small><span class="mr">दिवस</span><span class="en">DAYS</span></small></div>
+                  <div><b id="cdH">0</b><small><span class="mr">तास</span><span class="en">HRS</span></small></div>
+                  <div><b id="cdM">0</b><small><span class="mr">मिनिटे</span><span class="en">MIN</span></small></div>
+                  <div><b id="cdS">0</b><small><span class="mr">सेकंद</span><span class="en">SEC</span></small></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Page 3 (top): bride and groom -->
+          <div class="face back">
+            <div class="page-in">
+              <svg class="corner tl" aria-hidden="true"><use href="#corner" /></svg>
+              <svg class="corner tr" aria-hidden="true"><use href="#corner" /></svg>
+              <div class="content">
+                <p class="kicker"><span class="mr">वधू</span><span class="en">THE BRIDE</span></p>
+                <p class="person-name"><span class="mr">चि. सौ. कां. सिद्धी</span><span class="en">Chi. Sau. Ka. Siddhi</span></p>
+                <p class="line"><span class="mr">श्री. यशवंत मालजी चाळके यांची ज्येष्ठ कन्या</span><span class="en">Elder daughter of Shri. Yashwant Malji Chalke</span></p>
+                <p class="line soft"><span class="mr">मु. वारळ, ता. म्हसळा, जि. रायगड</span><span class="en">Waral, Tal. Mhasla, Dist. Raigad</span></p>
+                <svg class="divider sm" aria-hidden="true"><use href="#divider" /></svg>
+                <p class="kicker"><span class="mr">वर</span><span class="en">THE GROOM</span></p>
+                <p class="person-name"><span class="mr">चि. प्रतिक</span><span class="en">Chi. Pratik</span></p>
+                <p class="line"><span class="mr">कै. हरिश्चंद्र हरी भोपी यांचा कनिष्ठ पुत्र</span><span class="en">Younger son of Late Shri. Harishchandra Hari Bhopi</span></p>
+                <p class="line soft"><span class="mr">मु. वारळ, ता. म्हसळा, जि. रायगड</span><span class="en">Waral, Tal. Mhasla, Dist. Raigad</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Leaf 3 -->
+        <div class="leaf">
+          <!-- Page 4 (bottom): haldi -->
+          <div class="face front">
+            <div class="page-in">
+              <svg class="corner bl" aria-hidden="true"><use href="#corner" /></svg>
+              <svg class="corner br" aria-hidden="true"><use href="#corner" /></svg>
+              <div class="content">
+                <svg class="event-icon big" aria-hidden="true"><use href="#haldi" /></svg>
+                <p class="h"><span class="mr">हळदी समारंभ</span><span class="en">Haldi Ceremony</span></p>
+                <svg class="divider sm" aria-hidden="true"><use href="#divider" /></svg>
+                <div class="date-row">
+                  <div class="date-side"><span class="mr">शनिवार</span><span class="en">SATURDAY</span></div>
+                  <div class="date-mid">
+                    <span class="date-day"><span class="mr">२७</span><span class="en">27</span></span>
+                    <span class="date-mon"><span class="mr">फेब्रुवारी २०२७</span><span class="en">FEB 2027</span></span>
+                  </div>
+                  <div class="date-side"><span class="mr">सकाळी<br />१०.०० वा.</span><span class="en">10:00<br />AM</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Page 5 (top): venue -->
+          <div class="face back">
+            <div class="page-in">
+              <svg class="corner tl" aria-hidden="true"><use href="#corner" /></svg>
+              <svg class="corner tr" aria-hidden="true"><use href="#corner" /></svg>
+              <div class="content">
+                <svg class="venue-icon" aria-hidden="true"><use href="#pin" /></svg>
+                <p class="kicker"><span class="mr">॥ विवाहस्थळ ॥</span><span class="en">VENUE</span></p>
+                <p class="venue-name"><span class="mr">“दत्त प्रसाद”</span><span class="en">“Datta Prasad”</span></p>
+                <p class="line"><span class="mr">श्री. यशवंत मालजी चाळके</span><span class="en">Shri. Yashwant Malji Chalke</span></p>
+                <p class="line"><span class="mr">स्वयंभू दत्त मंदिर रोड (दत्तवाडी),</span><span class="en">Swayambhu Datta Mandir Road (Dattawadi),</span></p>
+                <p class="line"><span class="mr">मु. वारळ, ता. म्हसळा, जि. रायगड</span><span class="en">Waral, Tal. Mhasla, Dist. Raigad</span></p>
+                <a class="pill" href="https://maps.app.goo.gl/HfZuHEYysTwPBW1w5" target="_blank" rel="noopener">
+                  <svg aria-hidden="true"><use href="#map" /></svg>
+                  <span class="mr">नकाशा पहा</span><span class="en">Get Directions</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Leaf 4 -->
+        <div class="leaf">
+          <!-- Page 6 (bottom): hosts -->
+          <div class="face front">
+            <div class="page-in">
+              <svg class="corner bl" aria-hidden="true"><use href="#corner" /></svg>
+              <svg class="corner br" aria-hidden="true"><use href="#corner" /></svg>
+              <div class="content">
+                <p class="h"><span class="mr">निमंत्रक</span><span class="en">Invited By</span></p>
+                <svg class="divider sm" aria-hidden="true"><use href="#divider" /></svg>
+                <div class="host">
+                  <p class="person-name"><span class="mr">कु. पार्थ यशवंत चाळके</span><span class="en">Ku. Parth Yashwant Chalke</span></p>
+                  <a class="call" href="tel:+919321540670">
+                    <svg aria-hidden="true"><use href="#phone" /></svg>
+                    <span class="mr">९३२१५४०६७०</span><span class="en">93215 40670</span>
+                  </a>
+                </div>
+                <div class="host">
+                  <p class="person-name"><span class="mr">कु. शौर्य सागर पेटारे</span><span class="en">Ku. Shaurya Sagar Petare</span></p>
+                  <a class="call" href="tel:+918369825690">
+                    <svg aria-hidden="true"><use href="#phone" /></svg>
+                    <span class="mr">८३६९८२५६९०</span><span class="en">83698 25690</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Back cover (top) -->
+          <div class="face back cover">
+            <div class="page-in">
+              <svg class="mandala" aria-hidden="true"><use href="#mandala" /></svg>
+              <svg class="corner tl" aria-hidden="true"><use href="#corner" /></svg>
+              <svg class="corner tr" aria-hidden="true"><use href="#corner" /></svg>
+              <svg class="corner bl" aria-hidden="true"><use href="#corner" /></svg>
+              <svg class="corner br" aria-hidden="true"><use href="#corner" /></svg>
+              <div class="arch">
+                <p class="kicker"><span class="mr">॥ शुभमंगल सावधान ॥</span><span class="en">SHUBH MANGAL SAVDHAN</span></p>
+                <div class="monogram" aria-hidden="true">
+                  <span class="mr">सि</span><span class="en">S</span><i>&amp;</i><span class="mr">प्र</span><span class="en">P</span>
+                </div>
+                <p class="cover-date"><span class="mr">२८ · ०२ · २०२७</span><span class="en">28 · 02 · 2027</span></p>
+                <svg class="divider sm" aria-hidden="true"><use href="#divider" /></svg>
+                <p class="closing"><span class="mr">आपली उपस्थिती प्रार्थनीय</span><span class="en">Your presence is our blessing</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chiffon ribbon with a gold wax seal around the closed patrika; it comes loose on the first touch -->
+        <div class="ribbon" id="ribbon" aria-hidden="true">
+          <svg width="0" height="0" style="position: absolute">
+            <defs>
+              <linearGradient id="chiffon" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ebc9bf" />
+                <stop offset="0.16" stop-color="#d6a596" />
+                <stop offset="0.38" stop-color="#efd2c8" />
+                <stop offset="0.6" stop-color="#cd9787" />
+                <stop offset="0.8" stop-color="#e3b8ab" />
+                <stop offset="1" stop-color="#c08676" />
+              </linearGradient>
+              <linearGradient id="chiffonDeep" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#e2b4a6" />
+                <stop offset="0.45" stop-color="#c58c7c" />
+                <stop offset="1" stop-color="#a9705f" />
+              </linearGradient>
+              <linearGradient id="wrapShade" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#5a2a22" stop-opacity="0.45" />
+                <stop offset="1" stop-color="#5a2a22" stop-opacity="0" />
+              </linearGradient>
+              <!-- fine fibres running along the ribbon -->
+              <filter id="fabric" x="0" y="0" width="100%" height="100%">
+                <feTurbulence type="fractalNoise" baseFrequency="0.01 0.45" numOctaves="2" seed="7" result="noise" />
+                <feColorMatrix in="noise" type="matrix" values="0 0 0 0 0.35  0 0 0 0 0.18  0 0 0 0 0.15  0 0 0 0.14 0" result="tint" />
+                <feComposite in="tint" in2="SourceGraphic" operator="in" result="tex" />
+                <feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="tex" /></feMerge>
+              </filter>
+              <clipPath id="halfClip"><path d="M0 8 C 40 4, 95 9, 140 16 C 168 21, 188 30, 200 36 L 200 64 C 188 70, 168 79, 140 84 C 95 91, 40 96, 0 92 Z" /></clipPath>
+              <symbol id="ribbonHalf" viewBox="0 0 200 100" preserveAspectRatio="none">
+                <g clip-path="url(#halfClip)">
+                  <rect width="200" height="100" fill="url(#chiffon)" filter="url(#fabric)" />
+                  <g fill="none" stroke-linecap="round">
+                    <path d="M50 28 C 105 32, 160 40, 200 46" stroke="#9c6253" stroke-opacity="0.32" stroke-width="3.5" />
+                    <path d="M60 66 C 115 63, 165 58, 200 54" stroke="#9c6253" stroke-opacity="0.28" stroke-width="3.5" />
+                    <path d="M30 47 C 95 48, 160 49, 200 50" stroke="#fbe9e2" stroke-opacity="0.6" stroke-width="2.5" />
+                    <path d="M85 21 C 135 27, 175 35, 200 41" stroke="#fbe9e2" stroke-opacity="0.5" stroke-width="2" />
+                    <path d="M95 78 C 140 74, 178 65, 200 59" stroke="#fbe9e2" stroke-opacity="0.42" stroke-width="2" />
+                    <path d="M140 33 C 170 38, 188 43, 200 45" stroke="#9c6253" stroke-opacity="0.35" stroke-width="2" />
+                    <path d="M140 68 C 170 63, 188 58, 200 56" stroke="#9c6253" stroke-opacity="0.35" stroke-width="2" />
+                  </g>
+                  <rect width="16" height="100" fill="url(#wrapShade)" />
+                </g>
+                <path d="M0 8 C 40 4, 95 9, 140 16 C 168 21, 188 30, 200 36" fill="none" stroke="#f7e0d7" stroke-width="1.3" opacity="0.85" />
+                <path d="M0 92 C 40 96, 95 91, 140 84 C 168 79, 188 70, 200 64" fill="none" stroke="#94594b" stroke-width="1" opacity="0.5" />
+              </symbol>
+              <radialGradient id="waxGold" cx="0.36" cy="0.3" r="0.8">
+                <stop offset="0" stop-color="#fff2c6" />
+                <stop offset="0.28" stop-color="#e8c878" />
+                <stop offset="0.62" stop-color="#bb8d40" />
+                <stop offset="1" stop-color="#86602a" />
+              </radialGradient>
+              <radialGradient id="waxInner" cx="0.6" cy="0.65" r="0.75">
+                <stop offset="0" stop-color="#e9cb7e" />
+                <stop offset="0.6" stop-color="#c99d4d" />
+                <stop offset="1" stop-color="#a77c34" />
+              </radialGradient>
+              <radialGradient id="waxGlint" cx="0.3" cy="0.25" r="0.35">
+                <stop offset="0" stop-color="#fff" stop-opacity="0.65" />
+                <stop offset="1" stop-color="#fff" stop-opacity="0" />
+              </radialGradient>
+              <!-- uneven, poured-wax edge -->
+              <filter id="waxEdge" x="-10%" y="-10%" width="120%" height="120%">
+                <feTurbulence type="turbulence" baseFrequency="0.07" numOctaves="2" seed="5" result="t" />
+                <feDisplacementMap in="SourceGraphic" in2="t" scale="7" xChannelSelector="R" yChannelSelector="G" />
+              </filter>
+              <g id="sprig">
+                <path d="M50 74 C 50 62, 49 50, 52 36" fill="none" />
+                <path d="M50 64 C 42 62, 37 56, 37 51 C 44 52, 48 57, 50 64 Z" />
+                <path d="M51 56 C 59 54, 63 48, 63 43 C 56 44, 52 49, 51 56 Z" />
+                <path d="M51 47 C 44 45, 41 40, 41 35 C 47 36, 50 41, 51 47 Z" />
+                <circle cx="52.5" cy="30" r="3" /><circle cx="57" cy="27" r="2.6" /><circle cx="48" cy="27" r="2.6" /><circle cx="55.5" cy="22.5" r="2.4" /><circle cx="49.5" cy="22.5" r="2.4" />
+              </g>
+            </defs>
+          </svg>
+          <svg class="band left" viewBox="0 0 200 100" preserveAspectRatio="none"><use href="#ribbonHalf" /></svg>
+          <svg class="band right" viewBox="0 0 200 100" preserveAspectRatio="none"><use href="#ribbonHalf" /></svg>
+          <!-- gathered knot and the two loose ends -->
+          <svg class="tails" viewBox="0 0 200 200">
+            <g class="tail-l">
+              <path d="M94 64 C 88 92, 76 118, 58 148 L 74 142 L 81 154 C 97 124, 107 96, 107 68 Z" fill="url(#chiffonDeep)" />
+              <path d="M100 70 C 96 96, 86 122, 72 146" fill="none" stroke="#f5ddd4" stroke-opacity="0.55" stroke-width="2" />
+            </g>
+            <g class="tail-r">
+              <path d="M104 64 C 116 88, 134 110, 160 128 L 143 131 L 146 144 C 122 126, 102 100, 95 70 Z" fill="url(#chiffonDeep)" />
+              <path d="M102 70 C 112 94, 128 114, 150 132" fill="none" stroke="#f5ddd4" stroke-opacity="0.5" stroke-width="2" />
+            </g>
+            <g class="gather">
+              <path d="M100 60 C 84 42, 66 28, 58 32 C 51 50, 51 70, 58 88 C 66 92, 84 78, 100 60 Z" fill="url(#chiffon)" filter="url(#fabric)" />
+              <path d="M100 60 C 116 42, 134 28, 142 32 C 149 50, 149 70, 142 88 C 134 92, 116 78, 100 60 Z" fill="url(#chiffon)" filter="url(#fabric)" />
+              <g fill="none" stroke-linecap="round">
+                <path d="M98 58 C 86 46, 72 38, 62 40" stroke="#9c6253" stroke-opacity="0.4" stroke-width="2" />
+                <path d="M98 62 C 86 74, 72 82, 62 80" stroke="#9c6253" stroke-opacity="0.4" stroke-width="2" />
+                <path d="M102 58 C 114 46, 128 38, 138 40" stroke="#9c6253" stroke-opacity="0.4" stroke-width="2" />
+                <path d="M102 62 C 114 74, 128 82, 138 80" stroke="#9c6253" stroke-opacity="0.4" stroke-width="2" />
+                <path d="M96 60 C 82 58, 68 56, 58 58" stroke="#fbe9e2" stroke-opacity="0.6" stroke-width="2" />
+                <path d="M104 60 C 118 58, 132 56, 142 58" stroke="#fbe9e2" stroke-opacity="0.6" stroke-width="2" />
+              </g>
+            </g>
+          </svg>
+          <!-- gold wax seal -->
+          <svg class="seal" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="44" fill="url(#waxGold)" filter="url(#waxEdge)" />
+            <circle cx="50" cy="50" r="33.5" fill="url(#waxInner)" />
+            <circle cx="50" cy="50" r="33.5" fill="none" stroke="#7c5823" stroke-opacity="0.6" stroke-width="2.4" />
+            <circle cx="50.7" cy="51" r="34.6" fill="none" stroke="#fff3cc" stroke-opacity="0.55" stroke-width="1" />
+            <g fill="none" stroke="#fff1c4" stroke-opacity="0.7" stroke-width="1.6" transform="translate(0.7 0.8)"><use href="#sprig" /></g>
+            <g fill="#8e6626" fill-opacity="0.55" stroke="#76531f" stroke-width="1.4" stroke-linejoin="round"><use href="#sprig" /></g>
+            <g fill="#7c5823" fill-opacity="0.5">
+              <circle cx="50" cy="21" r="1.1" /><circle cx="50" cy="79" r="1.1" /><circle cx="21" cy="50" r="1.1" /><circle cx="79" cy="50" r="1.1" />
+              <circle cx="29.5" cy="29.5" r="0.9" /><circle cx="70.5" cy="29.5" r="0.9" /><circle cx="29.5" cy="70.5" r="0.9" /><circle cx="70.5" cy="70.5" r="0.9" />
+            </g>
+            <ellipse cx="50" cy="50" rx="44" ry="44" fill="url(#waxGlint)" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ============ Bottom bar ============ -->
+  <footer class="bar bottom" id="bottomBar">
+    <button class="btn" id="prevBtn" type="button" aria-label="मागील पान">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+    </button>
+    <div class="nav-mid">
+      <div class="hint">
+        <span class="tied"><span class="mr">रिबन सोडण्यासाठी स्पर्श करा</span><span class="en">Tap to untie the ribbon</span></span>
+        <span class="free"><span class="mr">उघडण्यासाठी स्पर्श करा</span><span class="en">Tap to open</span></span>
+      </div>
+      <div class="dots" id="dots" aria-hidden="true"></div>
+    </div>
+    <button class="btn" id="nextBtn" type="button" aria-label="पुढील पान">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+    </button>
+  </footer>
+
+  <!-- To change the song, replace music.mp3 next to this page with another file of the same name. -->
+  <audio id="song" src="music.mp3" loop preload="none"></audio>
+
+  <script>
+    (function () {
+      'use strict';
+      function $(id) { return document.getElementById(id); }
+      var root = document.documentElement;
+      var body = document.body;
+      var holder = $('holder');
+      var book = $('book');
+      var leaves = Array.prototype.slice.call(book.querySelectorAll('.leaf'));
+      var N = leaves.length;           // views: 0 = closed (front cover) ... N = closed (back cover)
+      var RATIO = 0.95;                // page width / page height
+      var reduceMotion = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var FLIP_MS = reduceMotion ? 350 : 950;
+
+      var TEXT = {
+        mr: { title: 'शुभविवाह · सिद्धी & प्रतिक', prev: 'मागील पान', next: 'पुढील पान', music: 'संगीत', done: 'शुभविवाह संपन्न · आशीर्वादाबद्दल धन्यवाद' },
+        en: { title: 'Wedding · Siddhi & Pratik', prev: 'Previous page', next: 'Next page', music: 'Music', done: 'Thank you for your blessings' }
+      };
+
+      /* ---------- language ---------- */
+      var LANG = 'mr';
+      try {
+        var q = /[?&]lang=(en|mr)\b/.exec(location.search);
+        LANG = q ? q[1] : (localStorage.getItem('inv-lang') || 'mr');
+      } catch (e) {}
+      function setLang(l) {
+        LANG = l === 'en' ? 'en' : 'mr';
+        root.lang = LANG;
+        document.title = TEXT[LANG].title;
+        Array.prototype.forEach.call(document.querySelectorAll('.lang-switch button'), function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-lang') === LANG ? 'true' : 'false');
+        });
+        $('prevBtn').setAttribute('aria-label', TEXT[LANG].prev);
+        $('nextBtn').setAttribute('aria-label', TEXT[LANG].next);
+        $('musicBtn').setAttribute('aria-label', TEXT[LANG].music);
+        try { localStorage.setItem('inv-lang', LANG); } catch (e) {}
+        tick();
+      }
+      Array.prototype.forEach.call(document.querySelectorAll('.lang-switch button'), function (b) {
+        b.addEventListener('click', function () { setLang(b.getAttribute('data-lang')); });
+      });
+
+      /* ---------- countdown ---------- */
+      var WEDDING = new Date('2027-02-28T14:25:00+05:30').getTime();
+      var MR_DIGITS = '०१२३४५६७८९';
+      function num(n, pad) {
+        var s = String(n);
+        if (pad && s.length < 2) s = '0' + s;
+        return LANG === 'mr' ? s.replace(/\d/g, function (d) { return MR_DIGITS[d]; }) : s;
+      }
+      function tick() {
+        var left = Math.max(0, WEDDING - Date.now());
+        if (!left) {
+          $('cd').style.display = 'none';
+          $('cdLabel').textContent = TEXT[LANG].done;
+          return;
+        }
+        var s = Math.floor(left / 1000);
+        $('cdD').textContent = num(Math.floor(s / 86400));
+        $('cdH').textContent = num(Math.floor(s / 3600) % 24, true);
+        $('cdM').textContent = num(Math.floor(s / 60) % 60, true);
+        $('cdS').textContent = num(s % 60, true);
+      }
+      setInterval(tick, 1000);
+
+
+      /* ---------- size the book to the screen ---------- */
+      var pw = 330, ph = 350;
+      function layout() {
+        var avW = window.innerWidth - 24;
+        var avH = window.innerHeight - $('topBar').offsetHeight - $('bottomBar').offsetHeight - 16;
+        ph = Math.min(avH / 2, avW / RATIO, 470);
+        pw = Math.floor(ph * RATIO);
+        ph = Math.floor(pw / RATIO);
+        book.style.setProperty('--pw', pw + 'px');
+        book.style.setProperty('--ph', ph + 'px');
+      }
+
+      /* ---------- folding ---------- */
+      var view = 0;        // how many leaves have been turned up
+      var busy = false;    // a leaf is moving
+      var dotsEl = $('dots');
+      for (var k = 0; k <= N; k++) dotsEl.appendChild(document.createElement('span')).className = 'dot';
+
+      // When closed, only one half of the book has a page: slide it to the middle.
+      function shiftFor(v) { return v === 0 ? -ph / 2 : v === N ? ph / 2 : 0; }
+      function setShift(px) { holder.style.transform = 'translate3d(0,' + px + 'px,0)'; }
+
+      /* ---------- soft pages: a turning leaf bends like card stock ----------
+         While a leaf moves it is split into three strips (the original page
+         clipped to the strip by the fold, plus two copies for the outer strips).
+         Each strip trails the one before by a few degrees, giving a gentle curve. */
+      var CUTS = [0, 0.32, 0.54, 0.72, 0.87, 1];  // strip edges, from the fold outwards (thin strips: no visible kinks)
+      var BEND = reduceMotion ? 0 : 6;             // most a strip trails the previous one (degrees)
+      function clipFace(face, back, from, to) {
+        // the back face is turned over inside the leaf, so its strip is measured from the other end
+        var top = back ? 1 - to : from, bottom = back ? from : 1 - to;
+        var c = 'inset(' + Math.max(0, top * ph - 1).toFixed(1) + 'px 0 ' + Math.max(0, bottom * ph - 1).toFixed(1) + 'px 0)';
+        face.style.clipPath = c;
+        face.style.webkitClipPath = c;
+      }
+      function bendOn(leaf) {
+        if (leaf._strips || !BEND) return;
+        var front = leaf.querySelector('.face.front'), back = leaf.querySelector('.face.back');
+        var strips = [{ box: leaf, front: front, back: back }];
+        clipFace(front, false, CUTS[0], CUTS[1]);
+        clipFace(back, true, CUTS[0], CUTS[1]);
+        var parent = leaf;
+        for (var i = 1; i < CUTS.length - 1; i++) {
+          var flap = document.createElement('div');
+          flap.className = 'flap';
+          flap.style.top = ((CUTS[i] - CUTS[i - 1]) * ph) + 'px';
+          var f2 = front.cloneNode(true), b2 = back.cloneNode(true);
+          [f2, b2].forEach(function (el) {
+            Array.prototype.forEach.call(el.querySelectorAll('[id]'), function (n) { n.removeAttribute('id'); });
+            el.style.top = (-CUTS[i] * ph) + 'px';
+            el.style.bottom = 'auto';
+            el.style.height = ph + 'px';
+          });
+          clipFace(f2, false, CUTS[i], CUTS[i + 1]);
+          clipFace(b2, true, CUTS[i], CUTS[i + 1]);
+          flap.appendChild(f2);
+          flap.appendChild(b2);
+          parent.appendChild(flap);
+          strips.push({ box: flap, front: f2, back: b2 });
+          parent = flap;
+        }
+        leaf._strips = strips;
+        leaf.classList.add('moving');
+      }
+      function bendOff(leaf) {
+        if (!leaf._strips) return;
+        var first = leaf._strips[0];
+        [first.front, first.back].forEach(function (el) { el.style.clipPath = ''; el.style.webkitClipPath = ''; });
+        if (leaf._strips[1]) leaf.removeChild(leaf._strips[1].box);
+        leaf._strips = null;
+        leaf.classList.remove('moving');
+        leaf.style.removeProperty('--lit');
+      }
+
+      // Leaf k at angle a (0 = lying on the bottom half, 180 = turned up onto the top half).
+      // dir: +1 turning up, -1 coming back down (the outer strips trail behind).
+      function draw(k, a, dir) {
+        var leaf = leaves[k];
+        var t = a / 180;
+        leaf.style.transform = 'rotateX(' + a + 'deg)';
+        var strips = leaf._strips || [{ box: leaf, front: leaf.querySelector('.face.front'), back: leaf.querySelector('.face.back') }];
+        var bend = leaf._strips ? -(dir || 1) * BEND * Math.sin(t * Math.PI) : 0;
+        var angle = a;
+        strips.forEach(function (st, i) {
+          if (i > 0) { st.box.style.transform = 'rotateX(' + bend.toFixed(2) + 'deg)'; angle += bend; }
+          // Show only the side that faces the viewer. backface-visibility alone is not
+          // reliable in every browser, and the hidden side would show through mirrored.
+          var frontUp = angle < 90;
+          st.front.style.visibility = frontUp ? '' : 'hidden';
+          st.back.style.visibility = frontUp ? 'hidden' : '';
+        });
+        // one even shade over the whole turning page, so the strip joins never show as lines
+        // (dims the page itself rather than laying a see-through layer on each strip,
+        //  which would draw twice where strips overlap and leave a dark line)
+        leaf.style.setProperty('--lit', (1 - Math.sin(t * Math.PI) * 0.28).toFixed(3));
+        setShift(shiftFor(k) * (1 - t) + shiftFor(k + 1) * t);
+      }
+      // Turned leaves stack on top, later ones above; waiting leaves stack below, earlier ones above.
+      // Browsers still let taps land on a page that faces away, so switch those off
+      // (otherwise the hidden venue page would cover the phone buttons).
+      function restack() {
+        leaves.forEach(function (l, i) {
+          var up = i < view;
+          l.style.zIndex = up ? 10 + i : 10 + N - i;
+          l.querySelector('.face.front').style.pointerEvents = up ? 'none' : '';
+          l.querySelector('.face.back').style.pointerEvents = up ? '' : 'none';
+        });
+      }
+      // When the book is closed, hide the pages tucked under the cover so their
+      // square corners do not peek out round the cover's rounded ones.
+      function showAllLeaves() { leaves.forEach(function (l) { l.style.visibility = ''; }); }
+      function settle() {
+        leaves.forEach(bendOff);
+        restack();
+        leaves.forEach(function (l, i) {
+          l.style.visibility = (view === 0 && i > 0) || (view === N && i < N - 1) ? 'hidden' : '';
+        });
+        leaves.forEach(function (l, i) { draw(i, i < view ? 180 : 0); });
+        setShift(shiftFor(view));
+        body.classList.toggle('is-open', view > 0);
+        $('prevBtn').disabled = view <= 0;
+        $('nextBtn').disabled = view >= N;
+        Array.prototype.forEach.call(dotsEl.children, function (d, i) { d.classList.toggle('on', i === view); });
+        if (view > 0) startPetals();
+      }
+      function ease(p) { return p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2; }
+      function turn(k, from, to, done) {
+        busy = true;
+        leaves[k].style.zIndex = 100;
+        showAllLeaves();
+        bendOn(leaves[k]);
+        var dir = to > from ? 1 : -1;
+        var ms = Math.max(220, FLIP_MS * Math.abs(to - from) / 180);
+        var t0 = null;
+        function step(now) {
+          if (t0 === null) t0 = now;
+          var p = Math.min(1, (now - t0) / ms);
+          draw(k, from + (to - from) * ease(p), dir);
+          if (p < 1) requestAnimationFrame(step);
+          else { busy = false; done(); }
+        }
+        requestAnimationFrame(step);
+      }
+      // The ribbon: the first touch on the closed patrika unties it, then the cover opens.
+      var ribbon = $('ribbon');
+      var tied = true;
+      function untie() {
+        tied = false;
+        busy = true;
+        body.classList.add('untied');
+        ribbon.classList.add('untie');
+        setTimeout(function () {
+          ribbon.style.display = 'none';
+          busy = false;
+          next();
+        }, reduceMotion ? 300 : 1150);
+      }
+      function next() {
+        if (busy || view >= N) return;
+        if (tied && view === 0) { untie(); return; }
+        var k = view;
+        turn(k, 0, 180, function () { view = k + 1; settle(); });
+      }
+      function prev() {
+        if (busy || view <= 0) return;
+        var k = view - 1;
+        turn(k, 180, 0, function () { view = k; settle(); });
+      }
+
+      /* ---------- drag a page up or down with a finger (or mouse), or tap ----------
+         Pointer events cover touch, mouse and pen alike. The page follows the
+         finger; let go past about 70 degrees (or flick) and it finishes turning. */
+      var drag = null;        // { id, x, y, time, k, dir, on, a }
+      var suppressClick = 0;  // ignore the click that follows a drag
+      book.addEventListener('pointerdown', function (e) {
+        if (busy || !e.isPrimary || (e.pointerType === 'mouse' && e.button !== 0)) { drag = null; return; }
+        drag = { id: e.pointerId, x: e.clientX, y: e.clientY, time: Date.now(), on: false, a: 0 };
+      });
+      book.addEventListener('pointermove', function (e) {
+        if (!drag || e.pointerId !== drag.id) return;
+        var dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+        if (!drag.on) {
+          if (Math.abs(dy) < 8 || Math.abs(dy) < Math.abs(dx)) return;
+          if (tied && view === 0) { drag = null; suppressClick = Date.now(); next(); return; } // a swipe on the tied cover unties the ribbon
+          if (dy < 0 && view < N) { drag.k = view; drag.dir = 1; }          // up: turn the next page up
+          else if (dy > 0 && view > 0) { drag.k = view - 1; drag.dir = -1; } // down: bring the last page back
+          else return;
+          drag.on = true;
+          leaves[drag.k].style.zIndex = 100;
+          showAllLeaves();
+          bendOn(leaves[drag.k]);
+          // capture only once dragging, so a plain tap still reaches links
+          try { book.setPointerCapture(e.pointerId); } catch (err) {}
+        }
+        e.preventDefault();
+        var p = Math.max(0, Math.min(1, (drag.dir === 1 ? -dy : dy) / (ph * 1.3)));
+        drag.a = drag.dir === 1 ? p * 180 : 180 - p * 180;
+        draw(drag.k, drag.a, drag.dir);
+      });
+      function endDrag(e, cancelled) {
+        if (!drag || e.pointerId !== drag.id) return;
+        var d = drag;
+        drag = null;
+        if (!d.on) return;                                    // a tap: the click handler deals with it
+        suppressClick = Date.now();
+        var moved = d.dir === 1 ? d.a : 180 - d.a;            // degrees turned in the drag direction
+        var speed = Math.abs(e.clientY - d.y) / Math.max(Date.now() - d.time, 1);   // px per ms
+        var complete = !cancelled && (moved > 70 || (speed > 0.45 && moved > 15));
+        var k = d.k;
+        var to = complete ? (d.dir === 1 ? 180 : 0) : (d.dir === 1 ? 0 : 180);
+        turn(k, d.a, to, function () {
+          if (complete) view = d.dir === 1 ? k + 1 : k;
+          settle();
+        });
+      }
+      book.addEventListener('pointerup', function (e) { endDrag(e, false); });
+      book.addEventListener('pointercancel', function (e) { endDrag(e, true); });
+      // Tap the lower half to go forward, the upper half to go back.
+      function tapAt(y) {
+        var r = book.getBoundingClientRect();
+        if (y > r.top + r.height / 2) next(); else prev();
+      }
+      book.addEventListener('click', function (e) {
+        if (Date.now() - suppressClick < 500) return;
+        if (e.target.closest && e.target.closest('a, button')) return;   // let links work
+        tapAt(e.clientY);
+      });
+
+      $('prevBtn').addEventListener('click', prev);
+      $('nextBtn').addEventListener('click', next);
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowDown' || e.key === 'PageDown') next();
+        else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp' || e.key === 'PageUp') prev();
+      });
+
+      var resizeTimer = null;
+      window.addEventListener('resize', function () {
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(function () { layout(); if (!busy) settle(); }, 120);
+      });
+
+      /* ---------- falling petals (after the book opens) ---------- */
+      var petalsOn = false;
+      function startPetals() {
+        if (petalsOn || reduceMotion) return;
+        petalsOn = true;
+        var layer = $('petals');
+        for (var k = 0; k < 14; k++) {
+          var p = document.createElement('div');
+          p.className = 'petal';
+          p.style.left = (Math.random() * 100) + '%';
+          p.style.animationDuration = (9 + Math.random() * 9) + 's';
+          p.style.animationDelay = (k < 4 ? Math.random() * 2 : -Math.random() * 16) + 's';
+          p.style.setProperty('--dx', (Math.random() * 140 - 70) + 'px');
+          var i = document.createElement('i');
+          i.style.setProperty('--s', (9 + Math.random() * 10) + 'px');
+          i.style.animationDuration = (2 + Math.random() * 2.5) + 's';
+          p.appendChild(i);
+          layer.appendChild(p);
+        }
+      }
+
+      /* ---------- music ---------- */
+      var song = $('song');
+      var musicBtn = $('musicBtn');
+      var chosen = false;      // the guest used the music button themselves
+      var wasPlaying = false;
+      function setBtn(on) { musicBtn.setAttribute('aria-pressed', on ? 'true' : 'false'); }
+      function play() {
+        var pr = song.play();
+        if (pr && pr.then) pr.then(function () { setBtn(true); }, function () { setBtn(false); });
+        else setBtn(true);
+      }
+      song.addEventListener('pause', function () { setBtn(false); });
+      song.addEventListener('playing', function () { setBtn(true); });
+      musicBtn.addEventListener('click', function () {
+        chosen = true;
+        if (song.paused) play(); else song.pause();
+      });
+      // Phones only allow sound after a tap, so the first tap anywhere starts the song.
+      function firstTap(e) {
+        if (chosen || (e.target && e.target.closest && e.target.closest('#musicBtn'))) return;
+        chosen = true;
+        play();
+        ['pointerup', 'touchend', 'keydown'].forEach(function (t) { document.removeEventListener(t, firstTap, true); });
+      }
+      ['pointerup', 'touchend', 'keydown'].forEach(function (t) { document.addEventListener(t, firstTap, true); });
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) { wasPlaying = !song.paused; song.pause(); }
+        else if (wasPlaying) play();
+      });
+
+      /* ---------- start ---------- */
+      layout();
+      settle();
+      setLang(LANG);
+      function reveal() { body.classList.add('ready'); }
+      if (document.fonts && document.fonts.ready) {
+        var shown = false;
+        var go = function () { if (!shown) { shown = true; reveal(); } };
+        document.fonts.ready.then(go);
+        setTimeout(go, 1500);
+      } else {
+        reveal();
+      }
+    })();
+  </script>
+</body>
+</html>
